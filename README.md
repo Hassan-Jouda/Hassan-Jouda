@@ -13,6 +13,8 @@
 ## 🚀 About Me
 
 🎓 Information Security Student at University College of Applied Sciences
+🎓 Computer Engineering and Intelligent Systems aT AUG
+
 
 🏆 First Place Winner in Programming & AI Competitions
 
